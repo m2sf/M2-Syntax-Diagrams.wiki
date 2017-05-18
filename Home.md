@@ -1,6 +1,6 @@
 ### Contents ###
 
-This repository contains common syntax diagrams for the M2C, M2J and M2Sharp compiler suite.
+This repository contains syntax diagrams for the M2C, M2J and M2Sharp compiler suite.
 
 ### Syntax Diagrams ###
 
