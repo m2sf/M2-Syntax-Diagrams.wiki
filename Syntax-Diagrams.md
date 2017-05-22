@@ -458,3 +458,28 @@
 ![Escaped Character](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/EscapedCharacter.png)
 <br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
+### Pragmas ###
+
+#### pragma ####
+![Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/pragma.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### pragmaBody ####
+![Pragma Body](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/pragmaBody.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### ffiPragma (M2C) ####
+![FFI Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ffiPragmaM2C.png)
+<br>&nbsp;<sup>**&bigtriangleup; M2C only**</sup>
+
+#### ffiPragma (M2J) ####
+![FFI Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ffiPragmaM2J.png)
+<br>&nbsp;<sup>**&bigtriangleup; M2J only**</sup>
+
+#### ffiPragma (M2Sharp) ####
+![FFI Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ffiPragmaM2Sharp.png)
+<br>&nbsp;<sup>**&bigtriangleup; M2Sharp only**</sup>
+
+#### ffidentPragma ####
+![FFIDENT Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ffidentPragma.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
