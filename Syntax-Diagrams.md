@@ -429,3 +429,32 @@
 #### Base16Digit ####
 ![Base-16 Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base16Digit.png)
 
+#### StringLiteral ####
+![String Literal](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/StringLiteral.png)
+
+#### SingleQuotedString ####
+![Single-Quoted String](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/SingleQuotedString.png)
+
+#### DoubleQuotedString ####
+![Double-Quoted String](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/DoubleQuotedString.png)
+
+#### QuotableCharacter (PIM) ####
+![Quotable Character](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/QuotableCharacterPIM.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
+
+#### QuotableCharacter (Extended) ####
+![Quotable Character](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/QuotableCharacter.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### Letter ####
+![Letter](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Letter.png)
+
+#### NonAlphaNumQuotable ####
+![Non-Alpha-Numeric Quotable 1](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NonAlphaNumQuotable1.png)
+![Non-Alpha-Numeric Quotable 2](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NonAlphaNumQuotable2.png)
+![Non-Alpha-Numeric Quotable 3](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NonAlphaNumQuotable3.png)
+
+#### EscapedCharacter ####
+![Escaped Character](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/EscapedCharacter.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
