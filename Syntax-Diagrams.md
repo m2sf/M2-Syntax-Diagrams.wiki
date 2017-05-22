@@ -162,7 +162,7 @@
 ![Procedure Header](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/procedureHeader.png)
 
 #### procedureSignature ####
-![Procedure Signature](https://github.com/m2sf/m2sharp/blob/master/png/procedureSignature.png)
+![Procedure Signature](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/procedureSignature.png)
 
 #### formalParams ####
 ![Formal Parameters](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/formalParams.png)
@@ -391,4 +391,3 @@
 
 #### AlphaNumSeq ####
 ![Alpha-Numeric Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/AlphaNumSeq.png)
-
