@@ -391,3 +391,41 @@
 
 #### AlphaNumSeq ####
 ![Alpha-Numeric Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/AlphaNumSeq.png)
+
+#### NumberLiteral (PIM) ####
+![Number Literal](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NumberLiteralPIM.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
+
+#### NumberLiteral (Extended) ####
+![Number Literal](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NumberLiteral.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### DecimalNumberTail ####
+![Decimal Number Tail](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/DecimalNumberTail.png)
+
+#### RealNumberTail ####
+![Real Number Tail](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/RealNumberTail.png)
+
+#### Base2DigitSeq ####
+![Base-2 Digit Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base2DigitSeq.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### Base8DigitSeq ####
+![Base-8 Digit Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base8DigitSeq.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
+
+#### Base16DigitSeq ####
+![Base-16 Digit Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base16DigitSeq.png)
+
+#### Digit ####
+![Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Digit.png)
+
+#### Base2Digit ####
+![Base-2 Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base2Digit.png)
+
+#### Base8Digit ####
+![Base-8 Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base8Digit.png)
+
+#### Base16Digit ####
+![Base-16 Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base16Digit.png)
+
