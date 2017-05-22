@@ -372,23 +372,23 @@
 ### Terminals ###
 
 #### Ident (default) ####
-![Ident](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Ident.png)
+![Identifier](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Ident.png)
 <br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### Ident (with option --lowline-identifiers) ####
-![Ident](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/IdentOPT.png)
+![Identifier](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/IdentOPT.png)
 <br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### M2Ident ####
-![M2Ident](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/M2Ident.png)
+![Modula-2 Identifier](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/M2Ident.png)
 
 #### LetterOrDigit ####
-![LetterOrDigit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/LetterOrDigit.png)
+![Letter or Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/LetterOrDigit.png)
 
 #### ForeignIdent ####
-![ForeignIdent](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ForeignIdent.png)
+![Foreign Identifier](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ForeignIdent.png)
 <br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### AlphaNumSeq ####
-![AlphaNumSeq](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/AlphaNumSeq.png)
+![Alpha-Numeric Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/AlphaNumSeq.png)
 
